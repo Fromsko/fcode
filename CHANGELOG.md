@@ -1,3 +1,5 @@
+# Changelog
+
 ## 0.3.2
 
 Archived upstream YCode releases v0.2.3–v0.2.6 so the fork tracks upstream before cutting its own releases.
@@ -9,8 +11,6 @@ Archived upstream YCode releases v0.2.3–v0.2.6 so the fork tracks upstream bef
 ### Notes
 
 - This is a docs-only release: no app changes, same code as 0.3.1 apart from the version bump to `0.3.2+3`.
-
-# Changelog
 
 ## 0.3.1
 
